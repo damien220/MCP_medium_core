@@ -1,0 +1,17 @@
+2025-12-06 13:53:17 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:10:45 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:13:40 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:14:50 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:15:42 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:16:48 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:17:31 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:18:19 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:18:19 | ERROR    | config | Missing required configuration keys: ['MISSING_KEY']
+2025-12-09 13:45:08 | ERROR    | tool.invalid_tool | TOOL_EXECUTION | Tool: invalid_tool | User: test_user_exec | Status: FAILED | Args: {} | Time: 0.002s | Error: Tool 'invalid_tool' not found
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: bad!session | Error: Request validation failed: Invalid session_id: Session ID contains invalid characters (only alphanumeric, dash, underscore allowed)
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: error_test_session | Error: Request validation failed: Invalid query: Query exceeds maximum length of 10000 characters (got 20000)
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: error_test_session | Error: Request validation failed: Invalid user_id: User ID length must be between 3 and 64 characters (got 2)
+2025-12-09 15:32:01 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:33:06 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:34:45 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:37:02 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)

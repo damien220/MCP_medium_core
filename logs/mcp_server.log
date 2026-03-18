@@ -1,0 +1,646 @@
+2025-12-06 13:53:17 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 13:53:17 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 13:53:17 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 13:53:17 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 13:53:17 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 13:53:17 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 13:53:17 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 13:53:17 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 13:53:17 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 13:53:17 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 13:53:17 | INFO     | config | Configuration initialization complete
+2025-12-06 14:10:45 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:10:45 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:10:45 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:10:45 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:10:45 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:10:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:10:45 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:10:45 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:10:45 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:10:45 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 14:10:45 | INFO     | config | Configuration initialization complete
+2025-12-06 14:13:40 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:13:40 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:13:40 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:13:40 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:13:40 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:13:40 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:13:40 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:13:40 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:13:40 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:14:50 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:14:50 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:14:50 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:14:50 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:14:50 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:14:50 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:14:50 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:14:50 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:14:50 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:14:50 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 14:14:50 | INFO     | config | Configuration initialization complete
+2025-12-06 14:15:42 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:15:42 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:15:42 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:15:42 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:15:42 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:15:42 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:15:42 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:15:42 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:15:42 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:15:42 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 14:15:42 | INFO     | config | Configuration initialization complete
+2025-12-06 14:16:48 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:16:48 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:16:48 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:16:48 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:16:48 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:16:48 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:16:48 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:16:48 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:16:48 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:17:31 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:17:31 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:17:31 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:17:31 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:17:31 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:17:31 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:17:31 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:17:31 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:17:31 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:17:31 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 14:17:31 | INFO     | config | Configuration initialization complete
+2025-12-06 14:18:19 | INFO     | server | SERVER_EVENT: Server started | Details: {'version': '1.0.0'}
+2025-12-06 14:18:19 | INFO     | server | SERVER_EVENT: Configuration loaded
+2025-12-06 14:18:19 | INFO     | requests | USER_REQUEST | User: user123 | Session: session_abc123 | Query: What is the weather in New York? | Context: {'ip': '192.168.1.1'}
+2025-12-06 14:18:19 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user123 | Status: SUCCESS | Args: {'location': 'New York', 'units': 'celsius'} | Time: 0.123s | Result: {'temperature': 22, 'conditions': 'Sunny'}
+2025-12-06 14:18:19 | ERROR    | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: user123 | Status: FAILED | Args: {'query': 'Python'} | Time: 0.050s | Error: API key not configured
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123 | Context: {'user_id': 'user123'}
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'user_id': 'user123'} | Error: Query cannot be empty
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: server
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MISSING_KEY | Status: MISSING | Requester: dispatcher
+2025-12-06 14:18:19 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-06 14:18:19 | INFO     | config | Configuration initialization complete
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_HOST | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: LOG_LEVEL | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: LOG_TO_CONSOLE | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: ENABLE_CACHING | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: CUSTOM_KEY | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | INFO     | config | CONFIG_SET | Key: CUSTOM_SETTING | Value: custom_value | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: CUSTOM_SETTING | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_HOST | Status: PROVIDED | Requester: get_all
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_PORT | Status: PROVIDED | Requester: get_all
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: SERVER_MODE | Status: PROVIDED | Requester: get_all
+2025-12-06 14:18:19 | ERROR    | config | Missing required configuration keys: ['MISSING_KEY']
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: LOG_LEVEL | Status: PROVIDED | Requester: test
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: user@example.com
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: user_id | Status: INVALID | Data: ab | Error: User ID length must be between 3 and 64 characters (got 2)
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather today?
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Error: Query cannot be empty
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: tool_name | Status: INVALID | Data: BadToolName | Error: Tool name must start with lowercase letter and contain only lowercase letters, numbers, and underscores
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_ARGUMENT_SIZE | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'test', 'max_results': 5}
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_ARGUMENT_SIZE | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: tool_arguments | Status: INVALID | Data: {'__private': 'value'} | Error: Argument key '__private' is not allowed (starts with '__')
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: user123
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather?
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'session_abc123', 'user_id': 'user123', 'query': 'What is the weather?...'}
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: STRICT_VALIDATION | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: custom | Status: VALID | Data: test_value
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: STRICT_VALIDATION | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: custom | Status: INVALID | Data: hi | Error: Length 2 is less than minimum 5
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123
+2025-12-06 14:18:19 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather?
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: LOG_LEVEL | Status: PROVIDED | Requester: integration_test
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_123 | Context: {'test': 'integration'}
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: session_abc123
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: user456
+2025-12-06 14:18:19 | DEBUG    | config | CONFIG_ACCESS | Key: MAX_QUERY_LENGTH | Status: PROVIDED | Requester: validation
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Get weather for London
+2025-12-06 14:18:19 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'session_abc123', 'user_id': 'user456', 'query': 'Get weather for London...'}
+2025-12-06 14:18:19 | INFO     | requests | USER_REQUEST | User: user456 | Session: session_abc123 | Query: Get weather for London
+2025-12-06 14:18:19 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: user456 | Status: SUCCESS | Args: {'location': 'London'} | Time: 0.234s | Result: {'temperature': 15, 'conditions': 'Cloudy'}
+2025-12-09 13:45:08 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 13:45:08 | INFO     | config | Configuration initialization complete
+2025-12-09 13:45:08 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 13:45:08 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_123 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in New York? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_123', 'user_id': 'test_user', 'query': 'What is the weather in New York... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_123 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data:  | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Query cannot be empty
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_123
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_123
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_123
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) explicitly requested | Session: test_session_123
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_456
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'test_user_exec', 'session_id': 'test_session_456'}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Paris', 'units': 'celsius'} | Context: {'user_id': 'test_user_exec', 'tool': 'get_weather'}
+2025-12-09 13:45:08 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: test_user_exec | Status: SUCCESS | Args: {'location': 'Paris', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Paris', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_456
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'test_user_exec', 'session_id': 'test_session_456'}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for MCP protocol', 'max_results': 5} | Context: {'user_id': 'test_user_exec', 'tool': 'web_search'}
+2025-12-09 13:45:08 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: test_user_exec | Status: SUCCESS | Args: {'query': 'Search for MCP protocol', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for MCP protocol', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for MCP protocol'", 'url': 'https://example.com/result1', 'snippet': 'This is a mock search r...
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: invalid_tool | Context: {'user_id': 'test_user_exec', 'session_id': 'test_session_456'}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {} | Context: {'user_id': 'test_user_exec', 'tool': 'invalid_tool'}
+2025-12-09 13:45:08 | ERROR    | tool.invalid_tool | TOOL_EXECUTION | Tool: invalid_tool | User: test_user_exec | Status: FAILED | Args: {} | Time: 0.002s | Error: Tool 'invalid_tool' not found
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: full_test_user | Session: full_test_session_1 | Query: What is the weather in Tokyo?
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: full_test_session_1 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: full_test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Tokyo? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'full_test_session_1', 'user_id': 'full_test_user', 'query': 'What is the weather in ... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: full_test_session_1
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'full_test_user', 'session_id': 'full_test_session_1'}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Tokyo', 'units': 'celsius'} | Context: {'user_id': 'full_test_user', 'tool': 'get_weather'}
+2025-12-09 13:45:08 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: full_test_user | Status: SUCCESS | Args: {'location': 'Tokyo', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Tokyo', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 13:45:08 | INFO     | dispatcher | Results aggregated | Session: full_test_session_1 | Success: 1 | Failed: 0
+2025-12-09 13:45:08 | INFO     | dispatcher | Dispatch completed | Session: full_test_session_1 | Tools: 1 | Time: 0.003s
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: full_test_user | Session: full_test_session_2 | Query: Search for Python MCP server examples
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: full_test_session_2 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: full_test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for Python MCP server examples | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'full_test_session_2', 'user_id': 'full_test_user', 'query': 'Search for Python MCP s... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: full_test_session_2
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'full_test_user', 'session_id': 'full_test_session_2'}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for Python MCP server examples', 'max_results': 5} | Context: {'user_id': 'full_test_user', 'tool': 'web_search'}
+2025-12-09 13:45:08 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: full_test_user | Status: SUCCESS | Args: {'query': 'Search for Python MCP server examples', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for Python MCP server examples', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for Python MCP server examples'", 'url': 'https://example.com/result1', 'snippe...
+2025-12-09 13:45:08 | INFO     | dispatcher | Results aggregated | Session: full_test_session_2 | Success: 1 | Failed: 0
+2025-12-09 13:45:08 | INFO     | dispatcher | Dispatch completed | Session: full_test_session_2 | Tools: 1 | Time: 0.001s
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: full_test_user | Session: full_test_session_3 | Query: Just a greeting message
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: full_test_session_3 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: full_test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Just a greeting message | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'full_test_session_3', 'user_id': 'full_test_user', 'query': 'Just a greeting message... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: full_test_session_3
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: test_user | Session: bad!session | Query: Test
+2025-12-09 13:45:08 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad!session | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID contains invalid characters (only alphanumeric, dash, underscore allowed)
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: bad!session | Error: Request validation failed: Invalid session_id: Session ID contains invalid characters (only alphanumeric, dash, underscore allowed)
+2025-12-09 13:45:08 | INFO     | dispatcher | Reloading tools...
+2025-12-09 13:45:08 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: error_test_user | Session: error_test_session | Query: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: error_test_session | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: error_test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | WARNING  | validation | VALIDATION | Type: query | Status: INVALID | Data: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx... | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Query exceeds maximum length of 10000 characters (got 20000)
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: error_test_session | Error: Request validation failed: Invalid query: Query exceeds maximum length of 10000 characters (got 20000)
+2025-12-09 13:45:08 | INFO     | requests | USER_REQUEST | User: ab | Session: error_test_session | Query: Test query
+2025-12-09 13:45:08 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: error_test_session | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 13:45:08 | WARNING  | validation | VALIDATION | Type: user_id | Status: INVALID | Data: ab | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: User ID length must be between 3 and 64 characters (got 2)
+2025-12-09 13:45:08 | ERROR    | dispatcher | Creating error response | Session: error_test_session | Error: Request validation failed: Invalid user_id: User ID length must be between 3 and 64 characters (got 2)
+2025-12-09 15:27:52 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:27:52 | INFO     | config | Configuration initialization complete
+2025-12-09 15:27:52 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:27:52 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:27:52 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:27:52 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:27:52 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:27:52 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:27:52 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:27:52 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:29:59 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:29:59 | INFO     | config | Configuration initialization complete
+2025-12-09 15:29:59 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:29:59 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:29:59 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:29:59 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:29:59 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:29:59 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:29:59 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:29:59 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:29:59 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:29:59 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:32:01 | INFO     | config | Configuration initialization complete
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:32:01 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:32:01 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:32:01 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:32:01 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:32:01 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:32:01 | INFO     | requests | USER_REQUEST | User: test_user_001 | Session: test_session_weather | Query: What is the weather in London? | Context: {'test': True}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_weather | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in London? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_weather', 'user_id': 'test_user_001', 'query': 'What is the weather in ... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_weather
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'test_user_001', 'session_id': 'test_session_weather'}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'London', 'units': 'celsius'} | Context: {'user_id': 'test_user_001', 'tool': 'get_weather'}
+2025-12-09 15:32:01 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: test_user_001 | Status: SUCCESS | Args: {'location': 'London', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'London', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': ...
+2025-12-09 15:32:01 | INFO     | dispatcher | Results aggregated | Session: test_session_weather | Success: 1 | Failed: 0
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatch completed | Session: test_session_weather | Tools: 1 | Time: 0.000s
+2025-12-09 15:32:01 | INFO     | requests | USER_REQUEST | User: test_user_002 | Session: test_session_search | Query: Search for Python tutorials
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_search | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for Python tutorials | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_search', 'user_id': 'test_user_002', 'query': 'Search for Python tutori... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_search
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'test_user_002', 'session_id': 'test_session_search'}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for Python tutorials', 'max_results': 5} | Context: {'user_id': 'test_user_002', 'tool': 'web_search'}
+2025-12-09 15:32:01 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: test_user_002 | Status: SUCCESS | Args: {'query': 'Search for Python tutorials', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for Python tutorials', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for Python tutorials'", 'url': 'https://example.com/result1', 'snippet': 'This is a mock ...
+2025-12-09 15:32:01 | INFO     | dispatcher | Results aggregated | Session: test_session_search | Success: 1 | Failed: 0
+2025-12-09 15:32:01 | INFO     | dispatcher | Dispatch completed | Session: test_session_search | Tools: 1 | Time: 0.006s
+2025-12-09 15:32:01 | INFO     | requests | USER_REQUEST | User: test_user_003 | Session: test_session_no_tools | Query: Just a regular message
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_no_tools | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Just a regular message | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_no_tools', 'user_id': 'test_user_003', 'query': 'Just a regular message... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:32:01 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_no_tools
+2025-12-09 15:32:01 | INFO     | requests | USER_REQUEST | User: test_user_005 | Session: bad! | Query: Test query
+2025-12-09 15:32:01 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:32:01 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:33:06 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:33:06 | INFO     | config | Configuration initialization complete
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: test_user_001 | Session: test_session_weather | Query: What is the weather in London? | Context: {'test': True}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_weather | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in London? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_weather', 'user_id': 'test_user_001', 'query': 'What is the weather in ... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_weather
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'test_user_001', 'session_id': 'test_session_weather'}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'London', 'units': 'celsius'} | Context: {'user_id': 'test_user_001', 'tool': 'get_weather'}
+2025-12-09 15:33:06 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: test_user_001 | Status: SUCCESS | Args: {'location': 'London', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'London', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': ...
+2025-12-09 15:33:06 | INFO     | dispatcher | Results aggregated | Session: test_session_weather | Success: 1 | Failed: 0
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatch completed | Session: test_session_weather | Tools: 1 | Time: 0.000s
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: test_user_002 | Session: test_session_search | Query: Search for Python tutorials
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_search | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for Python tutorials | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_search', 'user_id': 'test_user_002', 'query': 'Search for Python tutori... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_search
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'test_user_002', 'session_id': 'test_session_search'}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for Python tutorials', 'max_results': 5} | Context: {'user_id': 'test_user_002', 'tool': 'web_search'}
+2025-12-09 15:33:06 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: test_user_002 | Status: SUCCESS | Args: {'query': 'Search for Python tutorials', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for Python tutorials', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for Python tutorials'", 'url': 'https://example.com/result1', 'snippet': 'This is a mock ...
+2025-12-09 15:33:06 | INFO     | dispatcher | Results aggregated | Session: test_session_search | Success: 1 | Failed: 0
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatch completed | Session: test_session_search | Tools: 1 | Time: 0.000s
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: test_user_003 | Session: test_session_no_tools | Query: Just a regular message
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_no_tools | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Just a regular message | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_no_tools', 'user_id': 'test_user_003', 'query': 'Just a regular message... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_no_tools
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: test_user_005 | Session: bad! | Query: Test query
+2025-12-09 15:33:06 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:33:06 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: stdio_user | Session: stdio_session_001 | Query: What is the weather in Paris?
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: stdio_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: stdio_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Paris? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'stdio_session_001', 'user_id': 'stdio_user', 'query': 'What is the weather in Paris?... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: stdio_session_001
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'stdio_user', 'session_id': 'stdio_session_001'}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Paris', 'units': 'celsius'} | Context: {'user_id': 'stdio_user', 'tool': 'get_weather'}
+2025-12-09 15:33:06 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: stdio_user | Status: SUCCESS | Args: {'location': 'Paris', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Paris', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 15:33:06 | INFO     | dispatcher | Results aggregated | Session: stdio_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatch completed | Session: stdio_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: api_user | Session: api_session_001 | Query: Search for MCP documentation | Context: {'api': True}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: api_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: api_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for MCP documentation | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'api_session_001', 'user_id': 'api_user', 'query': 'Search for MCP documentation...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: api_session_001
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'api_user', 'session_id': 'api_session_001'}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for MCP documentation', 'max_results': 5} | Context: {'user_id': 'api_user', 'tool': 'web_search'}
+2025-12-09 15:33:06 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: api_user | Status: SUCCESS | Args: {'query': 'Search for MCP documentation', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for MCP documentation', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for MCP documentation'", 'url': 'https://example.com/result1', 'snippet': 'This is a moc...
+2025-12-09 15:33:06 | INFO     | dispatcher | Results aggregated | Session: api_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatch completed | Session: api_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:33:06 | INFO     | dispatcher | Reloading tools...
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: limit_user_000 | Session: limit_session_000 | Query: Test query 0
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 0 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_000', 'user_id': 'limit_user_000', 'query': 'Test query 0...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_000
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: limit_user_001 | Session: limit_session_001 | Query: Test query 1
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 1 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_001', 'user_id': 'limit_user_001', 'query': 'Test query 1...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_001
+2025-12-09 15:33:06 | INFO     | requests | USER_REQUEST | User: limit_user_002 | Session: limit_session_002 | Query: Test query 2
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 2 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_002', 'user_id': 'limit_user_002', 'query': 'Test query 2...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:33:06 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_002
+2025-12-09 15:33:06 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:33:06 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:34:45 | INFO     | config | Configuration initialization complete
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: test_user_001 | Session: test_session_weather | Query: What is the weather in London? | Context: {'test': True}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_weather | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in London? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_weather', 'user_id': 'test_user_001', 'query': 'What is the weather in ... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_weather
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'test_user_001', 'session_id': 'test_session_weather'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'London', 'units': 'celsius'} | Context: {'user_id': 'test_user_001', 'tool': 'get_weather'}
+2025-12-09 15:34:45 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: test_user_001 | Status: SUCCESS | Args: {'location': 'London', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'London', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': ...
+2025-12-09 15:34:45 | INFO     | dispatcher | Results aggregated | Session: test_session_weather | Success: 1 | Failed: 0
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatch completed | Session: test_session_weather | Tools: 1 | Time: 0.000s
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: test_user_002 | Session: test_session_search | Query: Search for Python tutorials
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_search | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for Python tutorials | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_search', 'user_id': 'test_user_002', 'query': 'Search for Python tutori... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_search
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'test_user_002', 'session_id': 'test_session_search'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for Python tutorials', 'max_results': 5} | Context: {'user_id': 'test_user_002', 'tool': 'web_search'}
+2025-12-09 15:34:45 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: test_user_002 | Status: SUCCESS | Args: {'query': 'Search for Python tutorials', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for Python tutorials', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for Python tutorials'", 'url': 'https://example.com/result1', 'snippet': 'This is a mock ...
+2025-12-09 15:34:45 | INFO     | dispatcher | Results aggregated | Session: test_session_search | Success: 1 | Failed: 0
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatch completed | Session: test_session_search | Tools: 1 | Time: 0.000s
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: test_user_003 | Session: test_session_no_tools | Query: Just a regular message
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_no_tools | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Just a regular message | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_no_tools', 'user_id': 'test_user_003', 'query': 'Just a regular message... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_no_tools
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: test_user_005 | Session: bad! | Query: Test query
+2025-12-09 15:34:45 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:34:45 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: stdio_user | Session: stdio_session_001 | Query: What is the weather in Paris?
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: stdio_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: stdio_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Paris? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'stdio_session_001', 'user_id': 'stdio_user', 'query': 'What is the weather in Paris?... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: stdio_session_001
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'stdio_user', 'session_id': 'stdio_session_001'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Paris', 'units': 'celsius'} | Context: {'user_id': 'stdio_user', 'tool': 'get_weather'}
+2025-12-09 15:34:45 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: stdio_user | Status: SUCCESS | Args: {'location': 'Paris', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Paris', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 15:34:45 | INFO     | dispatcher | Results aggregated | Session: stdio_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatch completed | Session: stdio_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: api_user | Session: api_session_001 | Query: Search for MCP documentation | Context: {'api': True}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: api_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: api_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for MCP documentation | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'api_session_001', 'user_id': 'api_user', 'query': 'Search for MCP documentation...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: api_session_001
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'api_user', 'session_id': 'api_session_001'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for MCP documentation', 'max_results': 5} | Context: {'user_id': 'api_user', 'tool': 'web_search'}
+2025-12-09 15:34:45 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: api_user | Status: SUCCESS | Args: {'query': 'Search for MCP documentation', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for MCP documentation', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for MCP documentation'", 'url': 'https://example.com/result1', 'snippet': 'This is a moc...
+2025-12-09 15:34:45 | INFO     | dispatcher | Results aggregated | Session: api_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatch completed | Session: api_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:34:45 | INFO     | dispatcher | Reloading tools...
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: limit_user_000 | Session: limit_session_000 | Query: Test query 0
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 0 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_000', 'user_id': 'limit_user_000', 'query': 'Test query 0...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_000
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: limit_user_001 | Session: limit_session_001 | Query: Test query 1
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 1 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_001', 'user_id': 'limit_user_001', 'query': 'Test query 1...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_001
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: limit_user_002 | Session: limit_session_002 | Query: Test query 2
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 2 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_002', 'user_id': 'limit_user_002', 'query': 'Test query 2...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_002
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: test_user | Session: exception_test | Query: Test query
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: exception_test | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'exception_test', 'user_id': 'test_user', 'query': 'Test query...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: exception_test
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:34:45 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:34:45 | INFO     | requests | USER_REQUEST | User: integration_user | Session: integration_session_001 | Query: What is the weather in Tokyo? | Context: {'source': 'integration_test'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: integration_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: integration_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Tokyo? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'integration_session_001', 'user_id': 'integration_user', 'query': 'What is the weath... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:34:45 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: integration_session_001
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'integration_user', 'session_id': 'integration_session_001'}
+2025-12-09 15:34:45 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Tokyo', 'units': 'celsius'} | Context: {'user_id': 'integration_user', 'tool': 'get_weather'}
+2025-12-09 15:34:45 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: integration_user | Status: SUCCESS | Args: {'location': 'Tokyo', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Tokyo', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 15:34:45 | INFO     | dispatcher | Results aggregated | Session: integration_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:34:45 | INFO     | dispatcher | Dispatch completed | Session: integration_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:37:02 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 15:37:02 | INFO     | config | Configuration initialization complete
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with provided ToolLoader
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: test_user_001 | Session: test_session_weather | Query: What is the weather in London? | Context: {'test': True}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_weather | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in London? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_weather', 'user_id': 'test_user_001', 'query': 'What is the weather in ... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_weather
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'test_user_001', 'session_id': 'test_session_weather'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'London', 'units': 'celsius'} | Context: {'user_id': 'test_user_001', 'tool': 'get_weather'}
+2025-12-09 15:37:02 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: test_user_001 | Status: SUCCESS | Args: {'location': 'London', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'London', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': ...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: test_session_weather | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: test_session_weather | Tools: 1 | Time: 0.005s
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: test_user_002 | Session: test_session_search | Query: Search for Python tutorials
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_search | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for Python tutorials | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_search', 'user_id': 'test_user_002', 'query': 'Search for Python tutori... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: test_session_search
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'test_user_002', 'session_id': 'test_session_search'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for Python tutorials', 'max_results': 5} | Context: {'user_id': 'test_user_002', 'tool': 'web_search'}
+2025-12-09 15:37:02 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: test_user_002 | Status: SUCCESS | Args: {'query': 'Search for Python tutorials', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for Python tutorials', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for Python tutorials'", 'url': 'https://example.com/result1', 'snippet': 'This is a mock ...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: test_session_search | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: test_session_search | Tools: 1 | Time: 0.000s
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: test_user_003 | Session: test_session_no_tools | Query: Just a regular message
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: test_session_no_tools | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user_003 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Just a regular message | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'test_session_no_tools', 'user_id': 'test_user_003', 'query': 'Just a regular message... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: test_session_no_tools
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: test_user_005 | Session: bad! | Query: Test query
+2025-12-09 15:37:02 | WARNING  | validation | VALIDATION | Type: session_id | Status: INVALID | Data: bad! | Context: {'dispatcher': 'request_validation', 'has_tools': False} | Error: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:37:02 | ERROR    | dispatcher | Creating error response | Session: bad! | Error: Request validation failed: Invalid session_id: Session ID length must be between 8 and 128 characters (got 4)
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: stdio_user | Session: stdio_session_001 | Query: What is the weather in Paris?
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: stdio_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: stdio_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Paris? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'stdio_session_001', 'user_id': 'stdio_user', 'query': 'What is the weather in Paris?... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: stdio_session_001
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'stdio_user', 'session_id': 'stdio_session_001'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Paris', 'units': 'celsius'} | Context: {'user_id': 'stdio_user', 'tool': 'get_weather'}
+2025-12-09 15:37:02 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: stdio_user | Status: SUCCESS | Args: {'location': 'Paris', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Paris', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: stdio_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: stdio_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: api_user | Session: api_session_001 | Query: Search for MCP documentation | Context: {'api': True}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: api_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: api_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for MCP documentation | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'api_session_001', 'user_id': 'api_user', 'query': 'Search for MCP documentation...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: api_session_001
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'api_user', 'session_id': 'api_session_001'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for MCP documentation', 'max_results': 5} | Context: {'user_id': 'api_user', 'tool': 'web_search'}
+2025-12-09 15:37:02 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: api_user | Status: SUCCESS | Args: {'query': 'Search for MCP documentation', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for MCP documentation', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for MCP documentation'", 'url': 'https://example.com/result1', 'snippet': 'This is a moc...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: api_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: api_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:37:02 | INFO     | dispatcher | Reloading tools...
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: limit_user_000 | Session: limit_session_000 | Query: Test query 0
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_000 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 0 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_000', 'user_id': 'limit_user_000', 'query': 'Test query 0...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_000
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: limit_user_001 | Session: limit_session_001 | Query: Test query 1
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 1 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_001', 'user_id': 'limit_user_001', 'query': 'Test query 1...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_001
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: limit_user_002 | Session: limit_session_002 | Query: Test query 2
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: limit_session_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: limit_user_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query 2 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'limit_session_002', 'user_id': 'limit_user_002', 'query': 'Test query 2...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: limit_session_002
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: test_user | Session: exception_test | Query: Test query
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: exception_test | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: test_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Test query | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'exception_test', 'user_id': 'test_user', 'query': 'Test query...'} | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 0 tool(s) detected via keyword matching | Session: exception_test
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 15:37:02 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: integration_user | Session: integration_session_001 | Query: What is the weather in Tokyo? | Context: {'source': 'integration_test'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: integration_session_001 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: integration_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: What is the weather in Tokyo? | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'integration_session_001', 'user_id': 'integration_user', 'query': 'What is the weath... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: integration_session_001
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: get_weather | Context: {'user_id': 'integration_user', 'session_id': 'integration_session_001'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'location': 'Tokyo', 'units': 'celsius'} | Context: {'user_id': 'integration_user', 'tool': 'get_weather'}
+2025-12-09 15:37:02 | INFO     | tool.get_weather | TOOL_EXECUTION | Tool: get_weather | User: integration_user | Status: SUCCESS | Args: {'location': 'Tokyo', 'units': 'celsius'} | Time: 0.000s | Result: {'location': 'Tokyo', 'temperature': 22, 'units': 'celsius', 'conditions': 'Partly Cloudy', 'humidity': 65, 'wind_speed': 12, 'wind_direction': 'NW', 'forecast': [{'day': 'Today', 'high': 25, 'low': 1...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: integration_session_001 | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: integration_session_001 | Tools: 1 | Time: 0.000s
+2025-12-09 15:37:02 | INFO     | requests | USER_REQUEST | User: integration_user | Session: integration_session_002 | Query: Search for asyncio documentation
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: session_id | Status: VALID | Data: integration_session_002 | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: user_id | Status: VALID | Data: integration_user | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: query | Status: VALID | Data: Search for asyncio documentation | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: request_message | Status: VALID | Data: {'session_id': 'integration_session_002', 'user_id': 'integration_user', 'query': 'Search for asynci... | Context: {'dispatcher': 'request_validation', 'has_tools': False}
+2025-12-09 15:37:02 | INFO     | dispatcher | Analysis: 1 tool(s) detected via keyword matching | Session: integration_session_002
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_name | Status: VALID | Data: web_search | Context: {'user_id': 'integration_user', 'session_id': 'integration_session_002'}
+2025-12-09 15:37:02 | INFO     | validation | VALIDATION | Type: tool_arguments | Status: VALID | Data: {'query': 'Search for asyncio documentation', 'max_results': 5} | Context: {'user_id': 'integration_user', 'tool': 'web_search'}
+2025-12-09 15:37:02 | INFO     | tool.web_search | TOOL_EXECUTION | Tool: web_search | User: integration_user | Status: SUCCESS | Args: {'query': 'Search for asyncio documentation', 'max_results': 5} | Time: 0.000s | Result: {'query': 'Search for asyncio documentation', 'result_count': 5, 'results': [{'title': "Search Result 1 for 'Search for asyncio documentation'", 'url': 'https://example.com/result1', 'snippet': 'This ...
+2025-12-09 15:37:02 | INFO     | dispatcher | Results aggregated | Session: integration_session_002 | Success: 1 | Failed: 0
+2025-12-09 15:37:02 | INFO     | dispatcher | Dispatch completed | Session: integration_session_002 | Tools: 1 | Time: 0.000s
+2025-12-09 16:04:53 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 16:04:53 | INFO     | config | Configuration initialization complete
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Reloading tools...
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 16:04:53 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:04:53 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-09 16:06:22 | INFO     | config | Configuration initialization complete
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Reloading tools...
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Tools reloaded | Details: {'tool_count': 2, 'tools': ['get_weather', 'web_search']}
+2025-12-09 16:06:22 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-09 16:06:22 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-22 16:17:39 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-22 16:17:39 | INFO     | config | Configuration initialization complete
+2025-12-22 16:17:39 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-22 16:17:39 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-22 16:19:21 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-22 16:19:21 | INFO     | config | Configuration initialization complete
+2025-12-22 16:19:21 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-22 16:19:21 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}
+2025-12-22 16:19:32 | WARNING  | config | CONFIG_LOADED | Source: Environment variables only (no .env file found)
+2025-12-22 16:19:32 | INFO     | config | Configuration initialization complete
+2025-12-22 16:19:32 | INFO     | dispatcher | Dispatcher initialized with 2 tools auto-loaded
+2025-12-22 16:19:32 | INFO     | server | SERVER_EVENT: Dispatcher initialized | Details: {'max_concurrent_tools': 5, 'strict_validation': True, 'available_tools': ['get_weather', 'web_search']}

@@ -1,0 +1,16 @@
+# Core dependencies for MCP Server
+pydantic>=2.0.0
+pydantic[email]>=2.0.0
+
+# Async support
+asyncio
+
+# Type checking and development tools
+typing-extensions>=4.0.0
+
+# Configuration management
+python-dotenv>=1.0.0
+
+# Optional: For future enhancements
+# requests>=2.31.0  # For HTTP requests in tools
+# aiohttp>=3.9.0    # For async HTTP requests
